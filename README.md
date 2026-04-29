@@ -9,7 +9,7 @@ The goal is to create a user-friendly and engaging fitness experience.
 
 ## 📄 Project Report
 
-
+1VIVA.pdf
 
 ---
 
